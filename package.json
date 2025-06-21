@@ -1,0 +1,17 @@
+{
+  "name": "google-maps-address-autocomplete",
+  "version": "0.0.1",
+  "scripts": {
+    "build": "weweb build",
+    "serve": "weweb serve"
+  },
+  "devDependencies": {
+    "@weweb/cli": "latest"
+  },
+  "type": "wwElement",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/weweb-assets/google-maps-address-autocomplete"
+  },
+  "homepage": "https://github.com/weweb-assets/google-maps-address-autocomplete"
+}
